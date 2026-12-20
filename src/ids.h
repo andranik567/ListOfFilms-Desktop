@@ -1,0 +1,27 @@
+#pragma once
+#define ID_ICON 1
+#define ID_NAME 101
+#define ID_MOVIE 102
+#define ID_EPISODES 103
+#define ID_EPEDIT 104
+#define F_TITLE 1001
+#define F_TYPE 1002
+#define F_COLLECTION 1003
+#define F_SECTION 1004
+#define F_HOURS 1005
+#define F_MIN 1006
+#define F_SEASONS 1007
+#define F_YEAR 1008
+#define F_GENRE 1009
+#define F_RATING 1010
+#define F_DESC 1011
+#define F_NOTE 1012
+#define F_POSTER 1013
+#define F_FAV 1014
+#define F_PICK 1015
+#define F_LIST 1016
+#define F_SEASON 1017
+#define F_TOGGLE 1018
+#define F_CLEAR 1019
+#define F_TIME_LABEL 1020
+#define F_EPEDIT 1021
